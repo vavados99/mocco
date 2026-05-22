@@ -1,0 +1,434 @@
+[
+  {
+    "viewport": "375x667",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"flex gap-5 w-max animate-marquee-x motion-reduce:animate-none group-hover:[anima\" right=5984 (vw=375) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "375x667",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<ul> cls=\"flex gap-5 pr-5 m-0 p-0 list-none\" right=5984 (vw=375) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "375x667",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<li> cls=\"\" right=5964 (vw=375) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "375x667",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"group relative shrink-0 w-[280px] lg:w-[320px] bg-surface rounded-card shadow-sm\" right=5964 (vw=375) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "375x667",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"relative aspect-[4/5] block bg-bg overflow-hidden\" right=5963 (vw=375) text=\"\""
+  },
+  {
+    "viewport": "375x667",
+    "page": "/contacts",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=375) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "375x667",
+    "page": "/catalog",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=375) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "375x667",
+    "page": "/catalog/chzkeik-mokko-traifl",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=375) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "375x667",
+    "page": "/faq",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=375) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "375x667",
+    "page": "/faq",
+    "area": "faq-mobile",
+    "detail": "mobile FAQ not 1col: rows=8 count=17"
+  },
+  {
+    "viewport": "375x667",
+    "page": "/quote",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=375) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"flex gap-5 w-max animate-marquee-x motion-reduce:animate-none group-hover:[anima\" right=5990 (vw=414) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<ul> cls=\"flex gap-5 pr-5 m-0 p-0 list-none\" right=5990 (vw=414) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<li> cls=\"\" right=5970 (vw=414) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"group relative shrink-0 w-[280px] lg:w-[320px] bg-surface rounded-card shadow-sm\" right=5970 (vw=414) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"relative aspect-[4/5] block bg-bg overflow-hidden\" right=5969 (vw=414) text=\"\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/contacts",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=414) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/catalog",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=414) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/catalog/chzkeik-mokko-traifl",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=414) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/faq",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=414) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "414x896",
+    "page": "/faq",
+    "area": "faq-mobile",
+    "detail": "mobile FAQ not 1col: rows=8 count=17"
+  },
+  {
+    "viewport": "414x896",
+    "page": "/quote",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=414) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"flex gap-5 w-max animate-marquee-x motion-reduce:animate-none group-hover:[anima\" right=5986 (vw=768) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<ul> cls=\"flex gap-5 pr-5 m-0 p-0 list-none\" right=5986 (vw=768) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<li> cls=\"\" right=5966 (vw=768) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"group relative shrink-0 w-[280px] lg:w-[320px] bg-surface rounded-card shadow-sm\" right=5966 (vw=768) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"relative aspect-[4/5] block bg-bg overflow-hidden\" right=5965 (vw=768) text=\"\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/contacts",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=768) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/catalog",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=768) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/catalog/chzkeik-mokko-traifl",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=768) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/faq",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=768) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "768x1024",
+    "page": "/quote",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=768) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"flex gap-5 w-max animate-marquee-x motion-reduce:animate-none group-hover:[anima\" right=6784 (vw=1024) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<ul> cls=\"flex gap-5 pr-5 m-0 p-0 list-none\" right=6784 (vw=1024) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<li> cls=\"\" right=6764 (vw=1024) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"group relative shrink-0 w-[280px] lg:w-[320px] bg-surface rounded-card shadow-sm\" right=6764 (vw=1024) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"relative aspect-[4/5] block bg-bg overflow-hidden\" right=6763 (vw=1024) text=\"\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/contacts",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1024) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/catalog",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1024) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/catalog/chzkeik-mokko-traifl",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1024) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/faq",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1024) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1024x768",
+    "page": "/quote",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1024) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"flex gap-5 w-max animate-marquee-x motion-reduce:animate-none group-hover:[anima\" right=6780 (vw=1280) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<ul> cls=\"flex gap-5 pr-5 m-0 p-0 list-none\" right=6780 (vw=1280) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<li> cls=\"\" right=6760 (vw=1280) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"group relative shrink-0 w-[280px] lg:w-[320px] bg-surface rounded-card shadow-sm\" right=6760 (vw=1280) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"relative aspect-[4/5] block bg-bg overflow-hidden\" right=6759 (vw=1280) text=\"\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/contacts",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1280) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/catalog",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1280) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/catalog/chzkeik-mokko-traifl",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1280) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/faq",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1280) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1280x720",
+    "page": "/quote",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1280) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"flex gap-5 w-max animate-marquee-x motion-reduce:animate-none group-hover:[anima\" right=6782 (vw=1440) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<ul> cls=\"flex gap-5 pr-5 m-0 p-0 list-none\" right=6782 (vw=1440) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<li> cls=\"\" right=6762 (vw=1440) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"group relative shrink-0 w-[280px] lg:w-[320px] bg-surface rounded-card shadow-sm\" right=6762 (vw=1440) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"relative aspect-[4/5] block bg-bg overflow-hidden\" right=6761 (vw=1440) text=\"\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/contacts",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1440) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/catalog",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1440) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/catalog/chzkeik-mokko-traifl",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1440) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/faq",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1440) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1440x900",
+    "page": "/quote",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1440) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"flex gap-5 w-max animate-marquee-x motion-reduce:animate-none group-hover:[anima\" right=6781 (vw=1920) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<ul> cls=\"flex gap-5 pr-5 m-0 p-0 list-none\" right=6781 (vw=1920) text=\"ХІТ Тірамісу (трайфл) Класика, в яку за\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<li> cls=\"\" right=6761 (vw=1920) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"group relative shrink-0 w-[280px] lg:w-[320px] bg-surface rounded-card shadow-sm\" right=6761 (vw=1920) text=\"Шоколадний чізкейк Шоколадно-вершковий,\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/",
+    "area": "element-overflow",
+    "detail": "<div> cls=\"relative aspect-[4/5] block bg-bg overflow-hidden\" right=6760 (vw=1920) text=\"\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/contacts",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1920) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/catalog",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1920) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/catalog/chzkeik-mokko-traifl",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1920) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/faq",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1920) text=\"До основного контенту\""
+  },
+  {
+    "viewport": "1920x1080",
+    "page": "/quote",
+    "area": "element-overflow",
+    "detail": "<a> cls=\"skip-link\" right=-9790 (vw=1920) text=\"До основного контенту\""
+  }
+]

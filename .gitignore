@@ -1,0 +1,56 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# next
+.next/
+out/
+
+# vercel
+.vercel
+
+# build / cache
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# tests / reports
+coverage/
+playwright-report/
+test-results/
+lighthouse-*.html
+lighthouse-*.json
+lh-*.json
+
+# Magnific image generation
+__pycache__/
+*.pyc
+public/generated/
+
+# MCP / local
+freepik-mcp/
+.mcp.json

@@ -1,0 +1,11 @@
+[
+  {"osm":3796255,"slug":"shevchenkivskyi","ua":"Шевченківський","en":"Shevchenkivskyi","pulse":"partner"},
+  {"osm":7340973,"slug":"kyivskyi","ua":"Київський","en":"Kyivskyi","pulse":null},
+  {"osm":7340970,"slug":"slobidskyi","ua":"Слобідський","en":"Slobidskyi","pulse":"partner"},
+  {"osm":3801249,"slug":"kholodnohirskyi","ua":"Холодногірський","en":"Kholodnohirskyi","pulse":"partner"},
+  {"osm":3801315,"slug":"osnovianskyi","ua":"Основ'янський","en":"Osnovianskyi","pulse":null},
+  {"osm":7340972,"slug":"nemyshlianskyi","ua":"Немишлянський","en":"Nemyshlianskyi","pulse":null},
+  {"osm":3801278,"slug":"novobavarskyi","ua":"Новобаварський","en":"Novobavarskyi","pulse":null},
+  {"osm":7340969,"slug":"industrialnyi","ua":"Індустріальний","en":"Industrialnyi","pulse":null},
+  {"osm":7340971,"slug":"saltivskyi","ua":"Салтівський","en":"Saltivskyi","pulse":null}
+]
